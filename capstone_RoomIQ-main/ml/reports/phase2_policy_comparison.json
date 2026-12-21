@@ -1,0 +1,115 @@
+{
+  "assumptions": {
+    "light_rated_watts": 40.0,
+    "fan_rated_watts": 60.0,
+    "config": {
+      "fan_temp_on_threshold": 22.5,
+      "fan_temp_off_threshold": 21.5,
+      "fan_min_switching_interval_seconds": 300,
+      "light_lux_threshold": 250.0,
+      "light_vacancy_delay_seconds": 300
+    },
+    "rows": 9732,
+    "note": "Energy is on-minutes x ASSUMED wattage. Not measured."
+  },
+  "fan": [
+    {
+      "strategy": "always_on",
+      "on_minutes": 9732.0,
+      "on_percent": 100.0,
+      "switches": 0,
+      "shortest_gap_minutes": NaN,
+      "energy_proxy_kwh": 9.732,
+      "on_while_vacant_minutes": 7702.0,
+      "occupied_while_off_minutes": 0.0,
+      "hot_but_fan_off_minutes": 0.0
+    },
+    {
+      "strategy": "reactive_single_threshold (current temp, no hysteresis)",
+      "on_minutes": 870.0,
+      "on_percent": 8.939580764488287,
+      "switches": 12,
+      "shortest_gap_minutes": 1.0,
+      "energy_proxy_kwh": 0.87,
+      "on_while_vacant_minutes": 465.0,
+      "occupied_while_off_minutes": 1625.0,
+      "hot_but_fan_off_minutes": 0.0
+    },
+    {
+      "strategy": "roomiq (forecast + hysteresis + min interval)",
+      "on_minutes": 1270.0,
+      "on_percent": 13.049732840115084,
+      "switches": 6,
+      "shortest_gap_minutes": 262.0,
+      "energy_proxy_kwh": 1.27,
+      "on_while_vacant_minutes": 693.0,
+      "occupied_while_off_minutes": 1453.0,
+      "hot_but_fan_off_minutes": 0.0
+    }
+  ],
+  "light": [
+    {
+      "strategy": "always_on",
+      "on_minutes": 9732.0,
+      "on_percent": 100.0,
+      "switches": 0,
+      "shortest_gap_minutes": NaN,
+      "energy_proxy_kwh": 6.488,
+      "on_while_vacant_minutes": 7702.0,
+      "occupied_while_off_minutes": 0.0
+    },
+    {
+      "strategy": "oracle_true_occupancy (upper bound; uses ground truth)",
+      "on_minutes": 2030.0,
+      "on_percent": 20.859021783806,
+      "switches": 47,
+      "shortest_gap_minutes": 1.0,
+      "energy_proxy_kwh": 1.3533333333333335,
+      "on_while_vacant_minutes": 0.0,
+      "occupied_while_off_minutes": 0.0
+    },
+    {
+      "strategy": "roomiq (lux threshold 250)",
+      "on_minutes": 130.0,
+      "on_percent": 1.3357994245787093,
+      "switches": 11,
+      "shortest_gap_minutes": 5.0,
+      "energy_proxy_kwh": 0.08666666666666666,
+      "on_while_vacant_minutes": 56.0,
+      "occupied_while_off_minutes": 1956.0
+    },
+    {
+      "strategy": "roomiq (lux threshold 400)",
+      "on_minutes": 768.0,
+      "on_percent": 7.891491985203452,
+      "switches": 15,
+      "shortest_gap_minutes": 5.0,
+      "energy_proxy_kwh": 0.512,
+      "on_while_vacant_minutes": 67.0,
+      "occupied_while_off_minutes": 1329.0
+    },
+    {
+      "strategy": "roomiq (lux threshold 600)",
+      "on_minutes": 1799.0,
+      "on_percent": 18.485408960131526,
+      "switches": 26,
+      "shortest_gap_minutes": 5.0,
+      "energy_proxy_kwh": 1.1993333333333336,
+      "on_while_vacant_minutes": 91.0,
+      "occupied_while_off_minutes": 322.0
+    },
+    {
+      "strategy": "roomiq (lux threshold 1000)",
+      "on_minutes": 1885.0,
+      "on_percent": 19.369091656391284,
+      "switches": 36,
+      "shortest_gap_minutes": 1.0,
+      "energy_proxy_kwh": 1.2566666666666668,
+      "on_while_vacant_minutes": 94.0,
+      "occupied_while_off_minutes": 239.0
+    }
+  ],
+  "caveat": "In UCI data the Light sensor reading largely reflects the room's own lamps being on when people are present, so a lux-gated rule rarely triggers; the lux sweep exposes this.",
+  "forecast_model_version": "v2",
+  "replay": "Test Set 2 (datatest2.txt), 9,732 usable minutes; occupancy-at-t taken from the recorded label"
+}

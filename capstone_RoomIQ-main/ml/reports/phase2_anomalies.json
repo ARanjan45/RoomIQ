@@ -1,0 +1,256 @@
+{
+  "method": "Per-sensor jump detector: flag a minute when |1-min change| >= 2.0 x the 99th percentile of training |change|. Sensors: Temperature, Humidity, CO2, HumidityRatio (Light excluded: lamp switching is legitimate).",
+  "threshold_k": 2.0,
+  "splits": {
+    "train": {
+      "rows": 8123,
+      "flag_rate_percent": 0.2585251754277976,
+      "episodes": 10,
+      "top_episodes": [
+        {
+          "start": "2015-02-09 22:11:00",
+          "end": "2015-02-09 22:14:59",
+          "minutes_flagged": 5,
+          "peak_score": 43.88235294117647,
+          "driver": "CO2",
+          "driver_z": 43.88235294117647
+        },
+        {
+          "start": "2015-02-09 14:26:59",
+          "end": "2015-02-09 14:29:00",
+          "minutes_flagged": 3,
+          "peak_score": 10.671568627451173,
+          "driver": "CO2",
+          "driver_z": 10.671568627451173
+        },
+        {
+          "start": "2015-02-09 21:48:00",
+          "end": "2015-02-09 21:49:59",
+          "minutes_flagged": 3,
+          "peak_score": 6.078431372549002,
+          "driver": "CO2",
+          "driver_z": -6.078431372549002
+        },
+        {
+          "start": "2015-02-05 14:31:59",
+          "end": "2015-02-05 14:32:59",
+          "minutes_flagged": 2,
+          "peak_score": 3.662291956888234,
+          "driver": "Humidity",
+          "driver_z": 3.662291956888234
+        },
+        {
+          "start": "2015-02-09 12:17:59",
+          "end": "2015-02-09 12:17:59",
+          "minutes_flagged": 1,
+          "peak_score": 2.771464183591109,
+          "driver": "Humidity",
+          "driver_z": 2.771464183591109
+        },
+        {
+          "start": "2015-02-06 15:22:00",
+          "end": "2015-02-06 15:26:00",
+          "minutes_flagged": 3,
+          "peak_score": 2.2985556125815094,
+          "driver": "Humidity",
+          "driver_z": 2.2985556125815094
+        },
+        {
+          "start": "2015-02-05 16:53:59",
+          "end": "2015-02-05 16:53:59",
+          "minutes_flagged": 1,
+          "peak_score": 2.2875577388370947,
+          "driver": "Humidity",
+          "driver_z": 2.2875577388370947
+        },
+        {
+          "start": "2015-02-09 16:45:00",
+          "end": "2015-02-09 16:45:00",
+          "minutes_flagged": 1,
+          "peak_score": 2.264705882352941,
+          "driver": "CO2",
+          "driver_z": -2.264705882352941
+        },
+        {
+          "start": "2015-02-09 18:23:59",
+          "end": "2015-02-09 18:23:59",
+          "minutes_flagged": 1,
+          "peak_score": 2.264705882352941,
+          "driver": "CO2",
+          "driver_z": -2.264705882352941
+        },
+        {
+          "start": "2015-02-10 09:04:00",
+          "end": "2015-02-10 09:04:00",
+          "minutes_flagged": 1,
+          "peak_score": 2.161764705882353,
+          "driver": "CO2",
+          "driver_z": 2.161764705882353
+        }
+      ]
+    },
+    "test1": {
+      "rows": 2645,
+      "flag_rate_percent": 0.15122873345935728,
+      "episodes": 2,
+      "top_episodes": [
+        {
+          "start": "2015-02-02 15:55:00",
+          "end": "2015-02-02 15:56:59",
+          "minutes_flagged": 3,
+          "peak_score": 4.368355451279295,
+          "driver": "Humidity",
+          "driver_z": -4.368355451279295
+        },
+        {
+          "start": "2015-02-04 10:14:00",
+          "end": "2015-02-04 10:14:00",
+          "minutes_flagged": 1,
+          "peak_score": 2.0705882352941205,
+          "driver": "CO2",
+          "driver_z": 2.0705882352941205
+        }
+      ]
+    },
+    "test2": {
+      "rows": 9732,
+      "flag_rate_percent": 4.572544184134813,
+      "episodes": 62,
+      "top_episodes": [
+        {
+          "start": "2015-02-11 18:45:00",
+          "end": "2015-02-11 19:17:00",
+          "minutes_flagged": 23,
+          "peak_score": 61.14705882352941,
+          "driver": "CO2",
+          "driver_z": 61.14705882352941
+        },
+        {
+          "start": "2015-02-12 08:15:00",
+          "end": "2015-02-12 08:29:00",
+          "minutes_flagged": 12,
+          "peak_score": 29.72549019607824,
+          "driver": "CO2",
+          "driver_z": -29.72549019607824
+        },
+        {
+          "start": "2015-02-18 00:39:00",
+          "end": "2015-02-18 00:49:59",
+          "minutes_flagged": 9,
+          "peak_score": 26.480392156862937,
+          "driver": "CO2",
+          "driver_z": 26.480392156862937
+        },
+        {
+          "start": "2015-02-17 22:07:00",
+          "end": "2015-02-17 23:03:00",
+          "minutes_flagged": 23,
+          "peak_score": 24.529411764705884,
+          "driver": "CO2",
+          "driver_z": 24.529411764705884
+        },
+        {
+          "start": "2015-02-18 01:41:59",
+          "end": "2015-02-18 02:06:59",
+          "minutes_flagged": 13,
+          "peak_score": 22.980392156862937,
+          "driver": "CO2",
+          "driver_z": -22.980392156862937
+        },
+        {
+          "start": "2015-02-12 02:39:59",
+          "end": "2015-02-12 04:32:00",
+          "minutes_flagged": 37,
+          "peak_score": 15.009803921568645,
+          "driver": "CO2",
+          "driver_z": 15.009803921568645
+        },
+        {
+          "start": "2015-02-18 00:14:00",
+          "end": "2015-02-18 00:20:00",
+          "minutes_flagged": 4,
+          "peak_score": 10.960784313725298,
+          "driver": "CO2",
+          "driver_z": -10.960784313725298
+        },
+        {
+          "start": "2015-02-12 11:19:00",
+          "end": "2015-02-12 11:25:00",
+          "minutes_flagged": 4,
+          "peak_score": 10.5,
+          "driver": "CO2",
+          "driver_z": -10.5
+        },
+        {
+          "start": "2015-02-16 01:34:00",
+          "end": "2015-02-16 01:34:59",
+          "minutes_flagged": 2,
+          "peak_score": 9.0,
+          "driver": "CO2",
+          "driver_z": 9.0
+        },
+        {
+          "start": "2015-02-17 12:16:00",
+          "end": "2015-02-17 12:20:00",
+          "minutes_flagged": 5,
+          "peak_score": 7.279411764705882,
+          "driver": "CO2",
+          "driver_z": -7.279411764705882
+        }
+      ]
+    }
+  },
+  "distribution_shift_note": "Test Set 2 flags far more minutes than training/Test 1 because its humidity and CO2 change faster minute-to-minute than in training (a genuine volatility shift), so the training-derived threshold is exceeded more often. Flags are 'unusually fast change', not confirmed faults.",
+  "synthetic_injection_tests": [
+    {
+      "injected": 200,
+      "jump_size_in_level_std": 0.25,
+      "recall": 0.975,
+      "recall_per_sensor": {
+        "Temperature": 0.9591836734693877,
+        "Humidity": 1.0,
+        "CO2": 1.0,
+        "HumidityRatio": 0.9444444444444444
+      },
+      "note": "SYNTHETIC jumps added to a copy of Test Set 2. Not evidence of real fault detection."
+    },
+    {
+      "injected": 200,
+      "jump_size_in_level_std": 0.5,
+      "recall": 1.0,
+      "recall_per_sensor": {
+        "Temperature": 1.0,
+        "Humidity": 1.0,
+        "CO2": 1.0,
+        "HumidityRatio": 1.0
+      },
+      "note": "SYNTHETIC jumps added to a copy of Test Set 2. Not evidence of real fault detection."
+    },
+    {
+      "injected": 200,
+      "jump_size_in_level_std": 1.0,
+      "recall": 1.0,
+      "recall_per_sensor": {
+        "Temperature": 1.0,
+        "Humidity": 1.0,
+        "CO2": 1.0,
+        "HumidityRatio": 1.0
+      },
+      "note": "SYNTHETIC jumps added to a copy of Test Set 2. Not evidence of real fault detection."
+    },
+    {
+      "injected": 200,
+      "jump_size_in_level_std": 3.0,
+      "recall": 1.0,
+      "recall_per_sensor": {
+        "Temperature": 1.0,
+        "Humidity": 1.0,
+        "CO2": 1.0,
+        "HumidityRatio": 1.0
+      },
+      "note": "SYNTHETIC jumps added to a copy of Test Set 2. Not evidence of real fault detection."
+    }
+  ],
+  "rejected_baseline_isolation_forest": "Isolation Forest (200 trees, contamination 1-2%) was tried first on the same synthetic injections: recall was only ~12-22% even for +6 to +10 sigma jumps, so it was rejected. (Development-run result.)",
+  "label_note": "No ground-truth anomaly labels exist in the dataset; flags are unsupervised."
+}

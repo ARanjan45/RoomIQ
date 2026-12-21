@@ -1,0 +1,58 @@
+{
+  "model": "Phase-2 HistGradientBoosting occupancy (t+10 min)",
+  "method": "Permutation importance: drop in F1 when one feature is shuffled (5 repeats)",
+  "split": "Validation (1625 rows)",
+  "total_features": 50,
+  "features": [
+    {
+      "name": "Light",
+      "importance": 0.49282842252688486,
+      "std": 0.013546330249624384
+    },
+    {
+      "name": "cos_time",
+      "importance": 0.2865294268420285,
+      "std": 0.016000458385840615
+    },
+    {
+      "name": "Light_roll_std_15m",
+      "importance": 0.0075383107029123545,
+      "std": 0.0010008621440198895
+    },
+    {
+      "name": "Light_roll_mean_15m",
+      "importance": 0.005641884201892822,
+      "std": 0.0010297863920266299
+    },
+    {
+      "name": "CO2_lag_10m",
+      "importance": 0.004219453446761801,
+      "std": 0.001460552093025167
+    },
+    {
+      "name": "Light_diff_10m",
+      "importance": 0.004139144983356324,
+      "std": 0.0
+    },
+    {
+      "name": "CO2_roll_std_15m",
+      "importance": 0.0033519574033765488,
+      "std": 0.001472736768583215
+    },
+    {
+      "name": "Light_roll_mean_5m",
+      "importance": 0.0032594304240871398,
+      "std": 0.0014503038999893385
+    },
+    {
+      "name": "HumidityRatio_roll_std_15m",
+      "importance": 0.0023213065645750985,
+      "std": 0.000965258363504455
+    },
+    {
+      "name": "sin_time",
+      "importance": 0.0022830152974393503,
+      "std": 0.0006343564897600438
+    }
+  ]
+}
